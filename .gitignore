@@ -1,0 +1,16 @@
+# Arduino build files
+build/
+*.hex
+*.elf
+*.bin
+
+# Temporary files
+*.tmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
